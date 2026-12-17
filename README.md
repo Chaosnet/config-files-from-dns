@@ -1,3 +1,6 @@
+> [!NOTE]
+> This program is to a large extent made redundant/obsolete by the NIC Hostname Server implementation in the [Chaosnet Bridge repo](https://github.com/bictorv/chaosnet-bridge), see the [documentation](https://github.com/bictorv/chaosnet-bridge/blob/master/doc/HOSTNAME.md). That program does not implement what the `-i` or `-I` options of this program does, though.
+
 Generate Chaos host info from DNS
 - ITS H3TEXT [see e.g. https://github.com/PDP-10/its/blob/master/build/h3text.2018]
 - Lispm HOSTS TEXT or BSD 4.1 hosts file [see e.g. https://tumbleweed.nu/r/sys/file?name=site/hosts.text.392&ci=tip]
